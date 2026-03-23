@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>StudyMate</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="dash-header">
+    <div class="dash-left">
+      <span class="back-arrow" > <a href="index.html">  ← </a></span>
+      <div class="logo">
+        <!-- <span class="logo-icon">📘</span> -->
+        <span class="logo-text">Study<span>Mate</span></span>
+      </div>
+    </div>
+
+    <button class="clear-btn">🗑️ Clear All</button>
+  </header>
+
+  <!-- Page Title -->
+  <section class="dash-title">
+    <span class="badge">✨ AI-Powered Study Assistant</span>
+    <h1>Your Study Dashboard</h1>
+    <p>Paste your notes below and let AI do the heavy lifting</p>
+  </section>
+
+  <!-- Notes Card -->
+  <section class="notes-card">
+    <div class="notes-header">
+      <span class="notes-icon">📄</span>
+      <div>
+        <h3>Your Notes</h3>
+        <p>Paste your study notes, lecture content, or any text you want to understand better</p>
+      </div>
+    </div>
+
+    <textarea class="notes-input" placeholder="Paste your notes here...
+
+For example:
+- Lecture notes
+- Textbook chapters
+- Study materials
+- Any content you want to summarize or generate questions from"></textarea>
+
+    <div class="notes-actions">
+      <button class="btn-summary">📄 Generate Summary</button>
+      <button class="btn-questions">❓ Generate Questions</button>
+    </div>
+
+    <div id="output-box" class="output-box" hidden>
+  <h3 id="output-title"></h3>
+  <div id="output-content"></div>
+</div>
+
+  </section>
+
+
+  <!-- Empty State -->
+  <section class="empty-state">
+    <div class="spark">✨</div>
+    <h3>Ready to Study Smarter?</h3>
+    <p>
+      Paste your notes above and click one of the buttons to get started.
+      Your AI-generated content will appear here.
+    </p>
+  </section>
+<script src="dashboard.js"></script>
+
+
+
+
+</body>
+</html>
